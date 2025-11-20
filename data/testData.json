@@ -1,0 +1,47 @@
+{
+  "homeUrl": "https://www.zigwheels.com/",
+
+  "login": {
+    "invalidEmail": "team@4",
+    "invalidPhone": "1@112344657",
+    "screenshots": {
+      "invalidEmail": "./screenshots/login_invalid_email.png",
+      "invalidPhone": "./screenshots/login_invalid_phone.png",
+      "emptyEmail": "./screenshots/empty-email-error.png",
+      "postLogin": "./screenshots/post-login.png"
+    }
+  },
+
+  "homePage": {
+    "tabs": {
+      "newsAndReviews": "NEWS & REVIEWS",
+      "fuelType": "Fuel Type"
+    },
+    "links": {
+      "autoNews": "Auto News",
+      "petrol": "Petrol"
+    },
+    "screenshots": {
+      "postLogin": "./screenshots/post-login.png"
+    }
+  },
+
+  "upcomingBikes": {
+    "brand": "Honda",
+    "screenshots": {
+      "homePage": "./screenshots/homePage.png"
+    },
+    "regex": {
+      "price": "(₹|Rs\\.)\\s?\\d+",
+      "launchDate": "\\d{4}"
+    }
+  },
+
+  "usedCars": {
+    "city": "Chennai",
+    "screenshots": {
+      "usedCarsSection": "./screenshots/usedCarsSection.png"
+    },
+    "expectedUrlPattern": "used-car"
+  }
+}

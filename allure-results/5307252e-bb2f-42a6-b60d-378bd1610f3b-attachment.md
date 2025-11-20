@@ -1,0 +1,388 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - generic:
+        - generic [ref=e4]:
+          - generic: 
+          - link "ZigWheels" [ref=e5] [cursor=pointer]:
+            - /url: /
+            - img "ZigWheels" [ref=e6]
+          - text: 
+        - navigation [ref=e8]:
+          - list [ref=e9]:
+            - listitem [ref=e10]:
+              - generic [ref=e11] [cursor=pointer]:
+                - generic: 
+                - text: NEWS & REVIEWS
+            - listitem [ref=e12]:
+              - generic [ref=e13] [cursor=pointer]:
+                - generic: 
+                - text: NEW CARS
+            - listitem [ref=e14]:
+              - generic [ref=e15] [cursor=pointer]:
+                - generic: 
+                - text: NEW BIKES
+            - listitem [ref=e16]:
+              - link "SCOOTERS" [ref=e17] [cursor=pointer]:
+                - /url: /scooters
+            - listitem [ref=e18]:
+              - generic [ref=e19] [cursor=pointer]:
+                - generic: 
+                - text: MORE
+        - generic [ref=e21]:
+          - textbox "Creta, Community, On Road Price, Ola S1, TVS Bikes" [ref=e22]:
+            - /placeholder: Search
+          - generic [ref=e23] [cursor=pointer]: 
+        - generic [ref=e27]:
+          - img "Avatar" [ref=e30] [cursor=pointer]
+          - text: Login
+  - main:
+    - generic:
+      - generic:
+        - generic [ref=e34]:
+          - generic:
+            - generic [ref=e37]:
+              - heading "Honda Upcoming Bikes in India" [level=1] [ref=e38]
+              - generic [ref=e39]: Honda is expected to launch 3 bikes in the year 2025-2026. Honda CBR500R, Honda CB500F and Honda Activa 7G are launching soon in India at an estimated price of Rs. 5.50 Lakh, Rs. 5.00 Lakh and Rs. 79,000, respectively.
+            - generic [ref=e40]:
+              - generic [ref=e41]:
+                - heading "Upcoming Honda Bikes in 2025-26" [level=2] [ref=e42]
+                - generic [ref=e43]: (3 bikes to show)
+                - generic [ref=e44]:
+                  - list:
+                    - listitem [ref=e45]:
+                      - generic [ref=e46] [cursor=pointer]: Scooters Only
+                    - listitem [ref=e47]:
+                      - generic [ref=e48] [cursor=pointer]: Sports Bikes
+              - list [ref=e49]:
+                - listitem [ref=e50]:
+                  - generic [ref=e51]:
+                    - generic "shortlist" [ref=e52] [cursor=pointer]
+                    - img "Honda CBR500R" [ref=e55] [cursor=pointer]
+                    - generic [ref=e56]:
+                      - link "Honda CBR500R" [ref=e57] [cursor=pointer]:
+                        - /url: /honda-bikes/cbr500r
+                        - strong [ref=e58]: Honda CBR500R
+                      - generic "Honda CBR500R Ex-Showroom Price" [ref=e59]: Rs. 5.50 Lakh
+                      - generic [ref=e60]: "Expected Launch : Nov 2025"
+                      - generic [ref=e62] [cursor=pointer]: Alert Me When Launched
+                - listitem [ref=e63]:
+                  - generic [ref=e64]:
+                    - generic "shortlist" [ref=e65] [cursor=pointer]
+                    - img "Honda CB500F" [ref=e68] [cursor=pointer]
+                    - generic [ref=e69]:
+                      - link "Honda CB500F" [ref=e70] [cursor=pointer]:
+                        - /url: /honda-bikes/cb500f
+                        - strong [ref=e71]: Honda CB500F
+                      - generic "Honda CB500F Ex-Showroom Price" [ref=e72]: Rs. 5.00 Lakh
+                      - generic [ref=e73]: "Expected Launch : Jan 2026"
+                      - generic [ref=e75] [cursor=pointer]: Alert Me When Launched
+                - listitem [ref=e76]:
+                  - generic [ref=e77]:
+                    - generic "shortlist" [ref=e78] [cursor=pointer]
+                    - img "Honda Activa 7G" [ref=e81] [cursor=pointer]
+                    - generic [ref=e82]:
+                      - link "Honda Activa 7G" [ref=e83] [cursor=pointer]:
+                        - /url: /honda-bikes/activa-7g
+                        - strong [ref=e84]: Honda Activa 7G
+                      - generic "Honda Activa 7G Ex-Showroom Price" [ref=e85]: Rs. 79,000
+                      - generic [ref=e86]: "Expected Launch : Jan 2026"
+                      - generic [ref=e88] [cursor=pointer]: Alert Me When Launched
+              - generic [ref=e90]:
+                - img "Image" [ref=e97]
+                - generic [ref=e100]:
+                  - generic [ref=e101]: Do you own a Car or Bike?
+                  - list [ref=e102]:
+                    - listitem [ref=e103]: Interact with community
+                    - listitem [ref=e104]: Become a Top Contributor
+                - generic [ref=e108]:
+                  - generic [ref=e109] [cursor=pointer]: Add Car
+                  - generic [ref=e110] [cursor=pointer]: Add Bike
+            - generic [ref=e112]:
+              - generic [ref=e113]:
+                - heading "Search Bikes by Top Brands" [level=2] [ref=e114]
+                - list [ref=e119]:
+                  - listitem [ref=e120]:
+                    - link "TVS" [ref=e121] [cursor=pointer]:
+                      - /url: /upcoming-tvs-bikes
+                      - img [ref=e122]
+                      - generic [ref=e123]: TVS
+                  - listitem [ref=e124]:
+                    - link "Bajaj" [ref=e125] [cursor=pointer]:
+                      - /url: /upcoming-bajaj-bikes
+                      - img [ref=e126]
+                      - generic [ref=e127]: Bajaj
+                  - listitem [ref=e128]:
+                    - link "Royal Enfield" [ref=e129] [cursor=pointer]:
+                      - /url: /upcoming-royal-enfield-bikes
+                      - img [ref=e130]
+                      - generic [ref=e131]: Royal Enfield
+                  - listitem [ref=e132]:
+                    - link "Yamaha" [ref=e133] [cursor=pointer]:
+                      - /url: /upcoming-yamaha-bikes
+                      - img [ref=e134]
+                      - generic [ref=e135]: Yamaha
+                  - listitem [ref=e136]:
+                    - link "Hero Moto Corp" [ref=e137] [cursor=pointer]:
+                      - /url: /upcoming-hero-bikes
+                      - img [ref=e138]
+                      - generic [ref=e139]: Hero Moto Corp
+                  - listitem [ref=e140]:
+                    - link "Suzuki" [ref=e141] [cursor=pointer]:
+                      - /url: /upcoming-suzuki-bikes
+                      - img [ref=e142]
+                      - generic [ref=e143]: Suzuki
+                  - listitem [ref=e144]:
+                    - link "KTM" [ref=e145] [cursor=pointer]:
+                      - /url: /upcoming-ktm-bikes
+                      - img [ref=e146]
+                      - generic [ref=e147]: KTM
+                  - listitem [ref=e148]:
+                    - link "Harley Davidson" [ref=e149] [cursor=pointer]:
+                      - /url: /upcoming-harley-davidson-bikes
+                      - img [ref=e150]
+                      - generic [ref=e151]: Harley Davidson
+                  - listitem [ref=e152]:
+                    - link "Vespa" [ref=e153] [cursor=pointer]:
+                      - /url: /upcoming-vespa-bikes
+                      - img [ref=e154]
+                      - generic [ref=e155]: Vespa
+                  - listitem [ref=e156]:
+                    - link "Ducati" [ref=e157] [cursor=pointer]:
+                      - /url: /upcoming-ducati-bikes
+                      - img [ref=e158]
+                      - generic [ref=e159]: Ducati
+                  - listitem [ref=e160]:
+                    - link "Kawasaki" [ref=e161] [cursor=pointer]:
+                      - /url: /upcoming-kawasaki-bikes
+                      - img [ref=e162]
+                      - generic [ref=e163]: Kawasaki
+                  - listitem [ref=e164]:
+                    - link "Benelli" [ref=e165] [cursor=pointer]:
+                      - /url: /upcoming-benelli-bikes
+                      - img [ref=e166]
+                      - generic [ref=e167]: Benelli
+                  - listitem [ref=e168]:
+                    - link "All Bike Brands" [ref=e169] [cursor=pointer]:
+                      - /url: /newbikes#manufacturers
+                      - text: All Bike Brands
+              - generic [ref=e174]:
+                - heading "Latest News on Honda Upcoming Bikes in India" [level=2] [ref=e175]
+                - list [ref=e180]:
+                  - listitem [ref=e181]:
+                    - img "Honda CB500 Hornet, CBR500R, CBR650R, CB1000 Hornet Patented In India, Launch Soon?" [ref=e182] [cursor=pointer]
+                    - generic [ref=e183]:
+                      - link "Honda CB500 Hornet, CBR500R, CBR650R, CB1000 Hornet Patented In India, Launch Soon?" [ref=e184] [cursor=pointer]:
+                        - /url: /news-features/general-news/honda-cb500-hornet-cbr500r-cbr650r-cb1000-hornet-patented-in-india-launch-soon/53043/
+                      - generic [ref=e185]: 15 May, 2024 | By Team ZigWheels
+                  - listitem [ref=e186]:
+                    - img "Will Honda Launch The CB500F In India Soon?" [ref=e187] [cursor=pointer]
+                    - generic [ref=e188]:
+                      - link "Will Honda Launch The CB500F In India Soon?" [ref=e189] [cursor=pointer]:
+                        - /url: /news-features/general-news/will-honda-launch-the-cb500f-in-india-soon/47622/
+                      - generic [ref=e190]: 7 Nov, 2022 | By Team ZigWheels
+                  - listitem [ref=e191]:
+                    - img "The 2021 Honda CB400F Looks Striking In The Flesh" [ref=e192] [cursor=pointer]
+                    - generic [ref=e193]:
+                      - link "The 2021 Honda CB400F Looks Striking In The Flesh" [ref=e194] [cursor=pointer]:
+                        - /url: /news-features/news/2021-honda-cb400f-unveiled-in-china/42878/
+                      - generic [ref=e195]: 4 Aug, 2021 | By Team ZigWheels
+                  - listitem [ref=e196]:
+                    - img "Brixton May Have An Answer To The Honda CB500F" [ref=e197] [cursor=pointer]
+                    - generic [ref=e198]:
+                      - link "Brixton May Have An Answer To The Honda CB500F" [ref=e199] [cursor=pointer]:
+                        - /url: /news-features/news/brixton-may-be-working-on-a-honda-cb500f-rival/42064/
+                      - generic [ref=e200]: 14 May, 2021 | By Team ZigWheels
+                  - listitem [ref=e201]:
+                    - img "Honda’s 500cc Models Are Ready For India" [ref=e202] [cursor=pointer]
+                    - generic [ref=e203]:
+                      - link "Honda’s 500cc Models Are Ready For India" [ref=e204] [cursor=pointer]:
+                        - /url: /news-features/news/honda-cbr500r-cb500x-and-cb500f-receive-euro-5-updates-india-launch-in-early-2021/39626/
+                      - generic [ref=e205]: 2 Sep, 2020 | By Team ZigWheels
+                  - listitem [ref=e206]:
+                    - img "Here’s All The Dope On Honda’s Upcoming 500cc Naked Motorcycle" [ref=e207] [cursor=pointer]
+                    - generic [ref=e208]:
+                      - link "Here’s All The Dope On Honda’s Upcoming 500cc Naked Motorcycle" [ref=e209] [cursor=pointer]:
+                        - /url: /news-features/news/honda-cb500f-5-things-to-know/37960/
+                      - generic [ref=e210]: 22 Mar, 2020 | By Team ZigWheels
+              - generic [ref=e212]:
+                - heading "FAQs on Upcoming Honda Bikes" [level=2] [ref=e213]
+                - generic [ref=e214]:
+                  - heading "What are the upcoming honda bikes in India 2025?" [level=3] [ref=e215] [cursor=pointer]: What are the upcoming honda bikes in India 2025?
+                  - generic [ref=e217]: The upcoming bikes in India are Honda CBR500R, Honda CB500F and Honda Activa 7G and many more..
+                  - heading "What are the upcoming honda commuter bikes in India?" [level=3] [ref=e218] [cursor=pointer]: What are the upcoming honda commuter bikes in India?
+                  - generic [ref=e220]: There are no upcoming honda commuter bikes
+                  - heading "What are the upcoming honda scooters in India?" [level=3] [ref=e221] [cursor=pointer]: What are the upcoming honda scooters in India?
+                  - generic [ref=e223]: The upcoming honda scooters are Honda Activa 7G, Honda Shine Electric and Honda Forza 350
+                  - heading "What are the upcoming honda sports bikes in India?" [level=3] [ref=e224] [cursor=pointer]: What are the upcoming honda sports bikes in India?
+                  - generic [ref=e226]: The upcoming honda sports bikes are Honda CBR500R, Honda CB500F and Honda CBR150R
+                  - heading "What are the upcoming honda cruiser bikes in India?" [level=3] [ref=e227] [cursor=pointer]: What are the upcoming honda cruiser bikes in India?
+                  - generic [ref=e229]: The upcoming honda cruiser bikes are Honda Rebel 300, Honda CB350 Cruiser and Honda CL500 Scrambler
+                  - heading "What are the upcoming honda bikes under 1 lakh?" [level=3] [ref=e230] [cursor=pointer]: What are the upcoming honda bikes under 1 lakh?
+                  - generic [ref=e232]: The upcoming honda bike under 1 lakh is Honda Activa 7G
+              - generic [ref=e234]:
+                - heading "Trending Honda Bikes and Scooters" [level=2] [ref=e235]
+                - generic [ref=e236]:
+                  - list [ref=e240]:
+                    - listitem [ref=e241]:
+                      - img "Honda Shine" [ref=e242] [cursor=pointer]
+                      - link "Shine" [ref=e243] [cursor=pointer]:
+                        - /url: /honda-bikes/cb-shine
+                      - generic [ref=e244]: Rs. 78,789
+                    - listitem [ref=e245]:
+                      - img "Honda SP 125" [ref=e246] [cursor=pointer]
+                      - link "SP125" [ref=e247] [cursor=pointer]:
+                        - /url: /honda-bikes/sp125
+                      - generic [ref=e248]: Rs. 85,815
+                    - listitem [ref=e249]:
+                      - img "Honda CB125 Hornet" [ref=e250] [cursor=pointer]
+                      - link "CB125 Hornet" [ref=e251] [cursor=pointer]:
+                        - /url: /honda-bikes/cb125-hornet
+                      - generic [ref=e252]: Rs. 1.03 Lakh
+                    - listitem [ref=e253]:
+                      - img "Honda Unicorn" [ref=e254] [cursor=pointer]
+                      - link "Unicorn" [ref=e255] [cursor=pointer]:
+                        - /url: /honda-bikes/unicorn
+                      - generic [ref=e256]: Rs. 1.11 Lakh
+                    - listitem [ref=e257]:
+                      - img "Honda SP160" [ref=e258] [cursor=pointer]
+                      - link "SP160" [ref=e259] [cursor=pointer]:
+                        - /url: /honda-bikes/sp160
+                      - generic [ref=e260]: Rs. 1.13 Lakh
+                  - link "All Honda Bikes" [ref=e263] [cursor=pointer]:
+                    - /url: https://www.zigwheels.com/honda-bikes
+        - generic [ref=e264]:
+          - generic [ref=e266]:
+            - heading "Trending Bikes in India" [level=2] [ref=e267]
+            - list [ref=e268]:
+              - listitem [ref=e269]:
+                - img "Royal Enfield Hunter 350" [ref=e270] [cursor=pointer]
+                - generic [ref=e271]:
+                  - link "Royal Enfield Hunter 350" [ref=e272] [cursor=pointer]:
+                    - /url: /royal-enfield-bikes/hunter
+                  - text: 1.38 Lakh
+              - listitem [ref=e273]:
+                - img "TVS Raider" [ref=e274] [cursor=pointer]
+                - generic [ref=e275]:
+                  - link "TVS Raider" [ref=e276] [cursor=pointer]:
+                    - /url: /tvs-bikes/raider
+                  - text: 80,500
+              - listitem [ref=e277]:
+                - img "Hero Splendor Plus" [ref=e278] [cursor=pointer]
+                - generic [ref=e279]:
+                  - link "Hero Splendor Plus" [ref=e280] [cursor=pointer]:
+                    - /url: /hero-bikes/splendor-plus
+                  - text: 73,902
+              - listitem [ref=e281]:
+                - img "Royal Enfield Continental GT 650" [ref=e282] [cursor=pointer]
+                - generic [ref=e283]:
+                  - link "Royal Enfield Continental GT 650" [ref=e284] [cursor=pointer]:
+                    - /url: /royal-enfield-bikes/continental-gt-650
+                  - text: 3.50 Lakh
+              - listitem [ref=e285]:
+                - img "Royal Enfield Classic 350" [ref=e286] [cursor=pointer]
+                - generic [ref=e287]:
+                  - link "Royal Enfield Classic 350" [ref=e288] [cursor=pointer]:
+                    - /url: /royal-enfield-bikes/classic-350
+                  - text: 1.81 Lakh
+            - link "All Best Bikes in India" [ref=e289] [cursor=pointer]:
+              - /url: /newbikes/best-bikes-in-india
+          - generic [ref=e290]:
+            - heading "Upcoming Bikes by Budget" [level=2] [ref=e291]
+            - list [ref=e292]:
+              - listitem [ref=e293]:
+                - link "Upcoming Bikes Under 1 Lakh" [ref=e294] [cursor=pointer]:
+                  - /url: /newbikes/upcoming-bikes-under-1-Lakh
+              - listitem [ref=e295]:
+                - link "Upcoming Bikes Under 2 Lakhs" [ref=e296] [cursor=pointer]:
+                  - /url: /newbikes/upcoming-bikes-between-1-to-2-Lakhs
+              - listitem [ref=e297]:
+                - link "Upcoming Bikes Under 5 Lakhs" [ref=e298] [cursor=pointer]:
+                  - /url: /newbikes/upcoming-bikes-between-2-to-5-Lakhs
+              - listitem [ref=e299]:
+                - link "Upcoming Bikes Above 5 Lakhs" [ref=e300] [cursor=pointer]:
+                  - /url: /newbikes/upcoming-bikes-above-5-Lakhs
+          - generic [ref=e303]:
+            - heading "Upcoming Bikes by Body Type" [level=2] [ref=e304]
+            - list [ref=e305]:
+              - listitem [ref=e306]:
+                - link "Cruiser" [ref=e307] [cursor=pointer]:
+                  - /url: /newbikes/upcoming-cruiser-bikes
+                  - generic [ref=e309]: Cruiser
+              - listitem [ref=e310]:
+                - link "Commuter" [ref=e311] [cursor=pointer]:
+                  - /url: /newbikes/upcoming-commuter-bikes
+                  - generic [ref=e313]: Commuter
+              - listitem [ref=e314]:
+                - link "Scooters" [ref=e315] [cursor=pointer]:
+                  - /url: /newbikes/upcoming-scooters
+                  - generic [ref=e317]: Scooters
+              - listitem [ref=e318]:
+                - link "Sports" [ref=e319] [cursor=pointer]:
+                  - /url: /newbikes/upcoming-sports-bikes
+                  - generic [ref=e321]: Sports
+              - listitem [ref=e322]:
+                - link "Electric" [ref=e323] [cursor=pointer]:
+                  - /url: /newbikes/upcoming-electric-bikes
+                  - generic [ref=e325]: Electric
+  - list [ref=e327]:
+    - listitem [ref=e328]:
+      - link "Home" [ref=e329] [cursor=pointer]:
+        - /url: https://www.zigwheels.com
+      - text: ›
+    - listitem [ref=e330]:
+      - link "Upcoming Bikes" [ref=e331] [cursor=pointer]:
+        - /url: /upcoming-bikes
+      - text: ›
+    - listitem [ref=e332]: Honda Bikes
+  - contentinfo [ref=e333]:
+    - text:    
+    - generic [ref=e335]:
+      - list [ref=e336]:
+        - listitem [ref=e337]:
+          - generic [ref=e338] [cursor=pointer]: About Us
+        - listitem [ref=e339]:
+          - generic [ref=e340] [cursor=pointer]: Advertise with us
+        - listitem [ref=e341]:
+          - generic [ref=e342] [cursor=pointer]: contact us
+      - list [ref=e343]:
+        - listitem [ref=e344]:
+          - link "Terms of use" [ref=e345] [cursor=pointer]:
+            - /url: /termsofuse
+        - listitem [ref=e346]:
+          - link "privacy policy" [ref=e347] [cursor=pointer]:
+            - /url: /privacypolicy
+        - listitem [ref=e348]:
+          - generic [ref=e349] [cursor=pointer]: feedback
+      - generic [ref=e350]:
+        - generic [ref=e351]:
+          - img "zig-logo" [ref=e353] [cursor=pointer]
+          - list [ref=e354]:
+            - listitem [ref=e355]:
+              - generic [ref=e357]: 
+            - listitem [ref=e358]:
+              - generic [ref=e360]: 
+            - listitem [ref=e361]:
+              - generic [ref=e363]: 
+            - listitem [ref=e364]:
+              - generic [ref=e366]: 
+        - generic [ref=e367]:
+          - text: Download ZigWheels app
+          - generic [ref=e368]:
+            - generic [ref=e369]: "4.4"
+            - generic [ref=e370]: 
+            - generic [ref=e371]: User Rating
+            - generic [ref=e372]: 10 Lakh+
+            - generic [ref=e373]: Download
+        - generic:
+          - img "appimg"
+          - img "appimg"
+    - generic [ref=e375]: © 2008-2025 Girnar Software Pvt. Ltd. All rights Reserved.
+  - generic [ref=e376]:
+    - heading "Compare" [level=3] [ref=e378]
+    - generic [ref=e380] [cursor=pointer]: Close
+    - generic [ref=e381] [cursor=pointer]: Compare Selected undefineds
+```

@@ -1,0 +1,598 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - generic:
+        - generic [ref=e4]:
+          - generic: 
+          - link "ZigWheels" [ref=e5] [cursor=pointer]:
+            - /url: /
+            - img "ZigWheels" [ref=e6]
+          - text: 
+        - navigation [ref=e8]:
+          - list [ref=e9]:
+            - listitem [ref=e10]:
+              - generic [ref=e11] [cursor=pointer]:
+                - generic: 
+                - text: NEWS & REVIEWS
+            - listitem [ref=e12]:
+              - generic [ref=e13] [cursor=pointer]:
+                - generic: 
+                - text: NEW CARS
+            - listitem [ref=e14]:
+              - generic [ref=e15] [cursor=pointer]:
+                - generic: 
+                - text: NEW BIKES
+            - listitem [ref=e16]:
+              - link "SCOOTERS" [ref=e17] [cursor=pointer]:
+                - /url: /scooters
+            - listitem [ref=e18]:
+              - generic [ref=e19] [cursor=pointer]:
+                - generic: 
+                - text: MORE
+        - generic [ref=e21]:
+          - textbox "Creta, Community, On Road Price, Ola S1, TVS Bikes" [ref=e22]:
+            - /placeholder: Search
+          - generic [ref=e23] [cursor=pointer]: 
+  - list [ref=e30]:
+    - listitem [ref=e31]:
+      - link "Home" [ref=e32] [cursor=pointer]:
+        - /url: https://www.zigwheels.com
+      - text: ›
+    - listitem [ref=e33]:
+      - link "Used Cars" [ref=e34] [cursor=pointer]:
+        - /url: /used-car
+      - text: ›
+    - listitem [ref=e35]: Search Results
+  - navigation [ref=e38]:
+    - list [ref=e40]:
+      - listitem [ref=e41]:
+        - generic "Used Cars" [ref=e42]
+      - listitem [ref=e43]:
+        - link "Sell Used Car" [ref=e44] [cursor=pointer]:
+          - /url: /sell-car
+      - listitem [ref=e45]:
+        - link "Used Car Valuation" [ref=e46] [cursor=pointer]:
+          - /url: /used-car-valuation
+  - generic [ref=e49]:
+    - generic [ref=e50]:
+      - generic [ref=e52]:
+        - generic [ref=e53]:
+          - generic [ref=e54]: Filters
+          - link "Reset All" [ref=e57] [cursor=pointer]:
+            - /url: javascript:void(0);
+        - textbox "City Name" [ref=e61]
+        - list [ref=e62]:
+          - listitem [ref=e63]:
+            - generic [ref=e66] [cursor=pointer]: Price Range
+            - generic [ref=e67]:
+              - combobox [ref=e69] [cursor=pointer]:
+                - option "Min Price" [selected]
+                - option "1 Lakh"
+                - option "2 Lakh"
+                - option "3 Lakh"
+                - option "4 Lakh"
+                - option "5 Lakh"
+                - option "6 Lakh"
+                - option "7 Lakh"
+                - option "8 Lakh"
+                - option "9 Lakh"
+                - option "10 Lakh"
+                - option "15 Lakh"
+                - option "20 Lakh"
+                - option "30 Lakh"
+                - option "50 Lakh"
+              - combobox [ref=e71] [cursor=pointer]:
+                - option "Max Price" [selected]
+                - option "1 Lakh"
+                - option "2 Lakh"
+                - option "3 Lakh"
+                - option "4 Lakh"
+                - option "5 Lakh"
+                - option "6 Lakh"
+                - option "7 Lakh"
+                - option "8 Lakh"
+                - option "9 Lakh"
+                - option "10 Lakh"
+                - option "15 Lakh"
+                - option "20 Lakh"
+                - option "30 Lakh"
+                - option "50 Lakh"
+                - option "Above 50 Lakh"
+              - list [ref=e72]:
+                - listitem [ref=e73]:
+                  - generic [ref=e74] [cursor=pointer]: Upto 2 lakh
+                  - radio "Upto 2 lakh" [ref=e76]
+                - listitem [ref=e77]:
+                  - generic [ref=e78] [cursor=pointer]: Under 5 Lakhs
+                  - radio "Under 5 Lakhs" [ref=e80]
+                - listitem [ref=e81]:
+                  - generic [ref=e82] [cursor=pointer]: Under 10 Lakhs
+                  - radio "Under 10 Lakhs" [ref=e84]
+                - listitem [ref=e85]:
+                  - generic [ref=e86] [cursor=pointer]: Under 15 Lakhs
+                  - radio "Under 15 Lakhs" [ref=e88]
+                - listitem [ref=e89]:
+                  - generic [ref=e90] [cursor=pointer]: Over 20 Lakhs
+                  - radio "Over 20 Lakhs" [ref=e92]
+          - listitem [ref=e93]:
+            - generic [ref=e96] [cursor=pointer]: Brand and Model
+            - generic [ref=e97]:
+              - textbox "Search Brand" [ref=e99]
+              - generic [ref=e100]: Popular Models
+              - list [ref=e102]:
+                - listitem [ref=e103]:
+                  - generic [ref=e104] [cursor=pointer]: Maruti 800
+                  - checkbox "Maruti 800" [ref=e105]
+                - listitem [ref=e106]:
+                  - generic [ref=e107] [cursor=pointer]: Maruti Swift
+                  - checkbox "Maruti Swift" [ref=e108]
+                - listitem [ref=e109]:
+                  - generic [ref=e110] [cursor=pointer]: Hyundai I10
+                  - checkbox "Hyundai I10" [ref=e111]
+                - listitem [ref=e112]:
+                  - generic [ref=e113] [cursor=pointer]: Hyundai Santro Xing
+                  - checkbox "Hyundai Santro Xing" [ref=e114]
+                - listitem [ref=e115]:
+                  - generic [ref=e116] [cursor=pointer]: Honda City
+                  - checkbox "Honda City" [ref=e117]
+                - listitem [ref=e118]:
+                  - generic [ref=e119] [cursor=pointer]: Toyota Innova
+                  - checkbox "Toyota Innova" [ref=e120]
+                - listitem [ref=e121]:
+                  - generic [ref=e122] [cursor=pointer]: Toyota Fortuner
+                  - checkbox "Toyota Fortuner" [ref=e123]
+                - listitem [ref=e124]:
+                  - generic [ref=e125] [cursor=pointer]: Mahindra XUV500
+                  - checkbox "Mahindra XUV500" [ref=e126]
+        - generic [ref=e127] [cursor=pointer]: + More Filters
+        - generic [ref=e128]:
+          - generic [ref=e129]: Used Cars in Top Cities
+          - list:
+            - listitem [ref=e130]:
+              - link "Used Cars in Delhi" [ref=e131] [cursor=pointer]:
+                - /url: https://www.zigwheels.com/used-car/Delhi
+            - listitem [ref=e132]:
+              - link "Used Cars in Mumbai" [ref=e133] [cursor=pointer]:
+                - /url: https://www.zigwheels.com/used-car/Mumbai
+            - listitem [ref=e134]:
+              - link "Used Cars in Bangalore" [ref=e135] [cursor=pointer]:
+                - /url: https://www.zigwheels.com/used-car/Bangalore
+            - listitem [ref=e136]:
+              - link "Used Cars in Pune" [ref=e137] [cursor=pointer]:
+                - /url: https://www.zigwheels.com/used-car/Pune
+            - listitem [ref=e138]:
+              - link "Used Cars in Hyderabad" [ref=e139] [cursor=pointer]:
+                - /url: https://www.zigwheels.com/used-car/Hyderabad
+            - listitem [ref=e140]:
+              - link "Used Cars in Chennai" [ref=e141] [cursor=pointer]:
+                - /url: https://www.zigwheels.com/used-car/Chennai
+            - listitem [ref=e142]:
+              - link "Used Cars in Kolkata" [ref=e143] [cursor=pointer]:
+                - /url: https://www.zigwheels.com/used-car/Kolkata
+            - listitem [ref=e144]:
+              - link "Used Cars in Ahmedabad" [ref=e145] [cursor=pointer]:
+                - /url: https://www.zigwheels.com/used-car/Ahmedabad
+            - listitem [ref=e146]:
+              - link "Used Cars in Jaipur" [ref=e147] [cursor=pointer]:
+                - /url: https://www.zigwheels.com/used-car/Jaipur
+            - listitem [ref=e148]:
+              - link "Used Cars in Coimbatore" [ref=e149] [cursor=pointer]:
+                - /url: https://www.zigwheels.com/used-car/Coimbatore
+            - listitem [ref=e150]:
+              - link "Used Cars in Gurgaon" [ref=e151] [cursor=pointer]:
+                - /url: https://www.zigwheels.com/used-car/Gurgaon
+            - listitem [ref=e152]:
+              - link "Used Cars in Noida" [ref=e153] [cursor=pointer]:
+                - /url: https://www.zigwheels.com/used-car/Noida
+            - listitem [ref=e154]:
+              - link "Used Cars in Thane" [ref=e155] [cursor=pointer]:
+                - /url: https://www.zigwheels.com/used-car/Thane
+            - listitem [ref=e156]:
+              - link "Used Cars in Lucknow" [ref=e157] [cursor=pointer]:
+                - /url: https://www.zigwheels.com/used-car/Lucknow
+            - listitem [ref=e158]:
+              - link "Used Cars in Chandigarh" [ref=e159] [cursor=pointer]:
+                - /url: https://www.zigwheels.com/used-car/Chandigarh
+            - listitem [ref=e160]:
+              - link "Used Cars in Navi-Mumbai" [ref=e161] [cursor=pointer]:
+                - /url: https://www.zigwheels.com/used-car/Navi-Mumbai
+      - insertion
+    - generic [ref=e163]:
+      - generic [ref=e166]:
+        - heading "Used Cars in India" [level=1] [ref=e167]
+        - generic [ref=e168]: (10000 Results)
+        - generic [ref=e169]:
+          - generic [ref=e170]: "Sort By :"
+          - combobox [ref=e173] [cursor=pointer]:
+            - option "Relevancy"
+            - option "Recency" [selected]
+            - 'option "Kms Driven : Low to High"'
+            - 'option "Kms Driven : High to Low"'
+            - 'option "Model year : Old to New"'
+            - 'option "Model year : New to Old"'
+            - 'option "Price : Low to High"'
+            - 'option "Price : High to Low"'
+        - generic [ref=e175]:
+          - generic [ref=e176]:
+            - text: 10000 second hand cars on is currently on sale. Used cars in price starts from Rs. 10,000. The most popular models are Kia Seltos 2019-2023 (Rs. 10.50 Lakh), Hyundai i20 2020-2023 (Rs. 6.75 Lakh), Audi A6 2011-2015 (Rs. 12.50 Lakh). To know more about 2nd hand cars in prices, photos, mileage, reviews, and other details, please select your desired model from the list below.
+            - generic [ref=e177]:
+              - heading "Top 5 Used Cars In India" [level=2] [ref=e178]
+              - table [ref=e179]:
+                - rowgroup [ref=e180]:
+                  - row "Model Price In India" [ref=e181]:
+                    - cell "Model" [ref=e182]
+                    - cell "Price In India" [ref=e183]
+                - rowgroup [ref=e184]:
+                  - row "Honda City Rs. 45,000 - 18.50 Lakh*" [ref=e185]:
+                    - cell "Honda City" [ref=e186]
+                    - cell "Rs. 45,000 - 18.50 Lakh*" [ref=e187]
+                  - row "Maruti Ertiga Rs. 1.50 Lakh - 15.50 Lakh*" [ref=e188]:
+                    - cell "Maruti Ertiga" [ref=e189]
+                    - cell "Rs. 1.50 Lakh - 15.50 Lakh*" [ref=e190]
+                  - row "Maruti Eeco Rs. 70,000 - 14.15 Lakh*" [ref=e191]:
+                    - cell "Maruti Eeco" [ref=e192]
+                    - cell "Rs. 70,000 - 14.15 Lakh*" [ref=e193]
+                  - row "Maruti Swift Dzire Rs. 65,000 - 9.50 Lakh*" [ref=e194]:
+                    - cell "Maruti Swift Dzire" [ref=e195]
+                    - cell "Rs. 65,000 - 9.50 Lakh*" [ref=e196]
+                  - row "BMW X3 Rs. 5.50 Lakh - 72.00 Lakh*" [ref=e197]:
+                    - cell "BMW X3" [ref=e198]
+                    - cell "Rs. 5.50 Lakh - 72.00 Lakh*" [ref=e199]
+          - generic [ref=e200] [cursor=pointer]: ...Read More
+        - generic [ref=e202]:
+          - list
+      - generic [ref=e208]:
+        - generic [ref=e210]:
+          - generic [ref=e211]:
+            - link "Kia Seltos 2019-2023 Kia Seltos HTK Plus D" [ref=e212] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img "Kia Seltos 2019-2023 Kia Seltos HTK Plus D" [ref=e213]
+            - generic [ref=e214]: 12 Photos
+          - generic [ref=e216]:
+            - link "Kia Seltos 2019-2023 Kia Seltos HTK Plus D" [ref=e217] [cursor=pointer]:
+              - /url: https://www.zigwheels.com/used-car/kia/used-kia-seltos-2019-2023/Kia-seltos-2019-2023-kia-seltos-htk-plus-d/63d76ce7-0436-416e-967b-5d501e99eb93
+            - generic [ref=e218]: D M Road
+            - generic [ref=e220]: Rs. 10.50 Lakh
+            - generic [ref=e221]:
+              - list [ref=e223]:
+                - listitem [ref=e224]: Diesel
+                - listitem [ref=e225]: 20000 Kms
+                - listitem [ref=e226]: 2020 Model
+              - generic [ref=e228] [cursor=pointer]: View Seller Details
+        - generic [ref=e230]:
+          - generic [ref=e231]:
+            - link "Hyundai i20 2020-2023 Hyundai i20 Magna BSVI" [ref=e232] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img "Hyundai i20 2020-2023 Hyundai i20 Magna BSVI" [ref=e233]
+            - generic [ref=e234]: 7 Photos
+          - generic [ref=e236]:
+            - link "Hyundai i20 2020-2023 Hyundai i20 Magna BSVI" [ref=e237] [cursor=pointer]:
+              - /url: https://www.zigwheels.com/used-car/hyundai/used-hyundai-i20-2020-2023/Hyundai-i20-2020-2023-hyundai-i20-magna-bsvi/98fec5b6-3206-45f8-97d8-0e9ab7274134
+            - generic [ref=e238]: Bsf Campus Yelahanka
+            - generic [ref=e240]: Rs. 6.75 Lakh
+            - generic [ref=e241]:
+              - list [ref=e243]:
+                - listitem [ref=e244]: Petrol
+                - listitem [ref=e245]: 54490 Kms
+                - listitem [ref=e246]: 2021 Model
+              - generic [ref=e248] [cursor=pointer]: View Seller Details
+        - generic [ref=e250]:
+          - generic [ref=e251]:
+            - link "Audi A6 2011-2015 Audi A6 2.0 TDI" [ref=e252] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img "Audi A6 2011-2015 Audi A6 2.0 TDI" [ref=e253]
+            - generic [ref=e254]: 4 Photos
+          - generic [ref=e256]:
+            - link "Audi A6 2011-2015 Audi A6 2.0 TDI" [ref=e257] [cursor=pointer]:
+              - /url: https://www.zigwheels.com/used-car/audi/used-audi-a6-2011-2015/Audi-a6-2011-2015-audi-a6-2.0-tdi/be65c6d7-cce9-440d-8294-7664d78ec245
+            - generic [ref=e258]: Nungambakkam
+            - generic [ref=e260]: Rs. 12.50 Lakh
+            - generic [ref=e261]:
+              - list [ref=e263]:
+                - listitem [ref=e264]: Diesel
+                - listitem [ref=e265]: 55000 Kms
+                - listitem [ref=e266]: 2013 Model
+              - generic [ref=e268] [cursor=pointer]: View Seller Details
+        - generic [ref=e270]:
+          - generic [ref=e271]:
+            - link "Maruti Eeco Maruti Eeco 5 Seater AC BSIV" [ref=e272] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img "Maruti Eeco Maruti Eeco 5 Seater AC BSIV" [ref=e273]
+            - generic [ref=e274]: 1 Photos
+          - generic [ref=e276]:
+            - link "Maruti Eeco Maruti Eeco 5 Seater AC BSIV" [ref=e277] [cursor=pointer]:
+              - /url: https://www.zigwheels.com/used-car/maruti/used-maruti-eeco/Maruti-eeco-maruti-eeco-5-seater-ac-bsiv/1b1747db-e163-4b14-a5ee-bab81348541f
+            - generic [ref=e278]: Sarkhej
+            - generic [ref=e280]: Rs. 2.50 Lakh
+            - generic [ref=e281]:
+              - list [ref=e283]:
+                - listitem [ref=e284]: Petrol
+                - listitem [ref=e285]: 100000 Kms
+                - listitem [ref=e286]: 2015 Model
+              - generic [ref=e288] [cursor=pointer]: View Seller Details
+        - generic [ref=e290]:
+          - generic [ref=e291]:
+            - link "Tata Tiago 2015-2019 Tata Tiago 1.2 Revotron XZ" [ref=e292] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img "Tata Tiago 2015-2019 Tata Tiago 1.2 Revotron XZ" [ref=e293]
+            - generic [ref=e294]: 4 Photos
+          - generic [ref=e296]:
+            - link "Tata Tiago 2015-2019 Tata Tiago 1.2 Revotron XZ" [ref=e297] [cursor=pointer]:
+              - /url: https://www.zigwheels.com/used-car/tata/used-tata-tiago-2015-2019/Tata-tiago-2015-2019-tata-tiago-1.2-revotron-xz/e7d00e60-0670-4e0a-858a-12c739a23d38
+            - generic [ref=e298]: Erandol
+            - generic [ref=e300]: Rs. 5.00 Lakh
+            - generic [ref=e301]:
+              - list [ref=e303]:
+                - listitem [ref=e304]: Petrol
+                - listitem [ref=e305]: 80000 Kms
+                - listitem [ref=e306]: 2019 Model
+              - generic [ref=e308] [cursor=pointer]: View Seller Details
+        - generic [ref=e310]:
+          - generic [ref=e311]:
+            - link "Kia Sonet 2020-2024 Kia Sonet 1.5 HTK Plus Diesel AT" [ref=e312] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img "Kia Sonet 2020-2024 Kia Sonet 1.5 HTK Plus Diesel AT" [ref=e313]
+            - generic [ref=e314]: 20 Photos
+          - generic [ref=e316]:
+            - link "Kia Sonet 2020-2024 Kia Sonet 1.5 HTK Plus Diesel AT" [ref=e317] [cursor=pointer]:
+              - /url: https://www.zigwheels.com/used-car/kia/used-kia-sonet-2020-2024/Kia-sonet-2020-2024-kia-sonet-1.5-htk-plus-diesel-at/cc43ef76-f703-4aca-a23c-11e827cc74e0
+            - generic [ref=e318]: Andheri East
+            - generic [ref=e320]: Rs. 9.45 Lakh
+            - generic [ref=e321]:
+              - list [ref=e323]:
+                - listitem [ref=e324]: Diesel
+                - listitem [ref=e325]: 27200 Kms
+                - listitem [ref=e326]: 2021 Model
+              - generic [ref=e328] [cursor=pointer]: View Seller Details
+        - generic [ref=e330]:
+          - generic [ref=e331]:
+            - text: Looking for Cars in a particular
+            - strong [ref=e332]: City
+            - text: "?"
+          - list [ref=e333]:
+            - listitem [ref=e334] [cursor=pointer]: Delhi
+            - listitem [ref=e335] [cursor=pointer]: Bangalore
+            - listitem [ref=e336] [cursor=pointer]: Mumbai
+            - listitem [ref=e337] [cursor=pointer]: Chennai
+            - listitem [ref=e338] [cursor=pointer]: Pune
+            - listitem [ref=e339] [cursor=pointer]: Hyderabad
+            - generic [ref=e341]:
+              - textbox "Search any other city" [ref=e342]
+              - text: 
+        - generic [ref=e344]:
+          - generic [ref=e345]:
+            - link "Volkswagen Vento 2015-2019 Volkswagen Vento 1.2 TSI Highline Plus AT" [ref=e346] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img "Volkswagen Vento 2015-2019 Volkswagen Vento 1.2 TSI Highline Plus AT" [ref=e347]
+            - generic [ref=e348]: 13 Photos
+          - generic [ref=e350]:
+            - link "Volkswagen Vento 2015-2019 Volkswagen Vento 1.2 TSI Highline Plus AT" [ref=e351] [cursor=pointer]:
+              - /url: https://www.zigwheels.com/used-car/volkswagen/used-volkswagen-vento-2015-2019/Volkswagen-vento-2015-2019-volkswagen-vento-1.2-tsi-highline-plus-at/4814ea1e-a8ce-4cce-a6f2-80e24d634a08
+            - generic [ref=e352]: D M Road
+            - generic [ref=e354]: Rs. 6.35 Lakh
+            - generic [ref=e355]:
+              - list [ref=e357]:
+                - listitem [ref=e358]: Petrol
+                - listitem [ref=e359]: 45000 Kms
+                - listitem [ref=e360]: 2018 Model
+              - generic [ref=e362] [cursor=pointer]: View Seller Details
+        - generic [ref=e364]:
+          - generic [ref=e365]:
+            - link "Honda Brio 2013-2016 Honda Brio VX" [ref=e366] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img "Honda Brio 2013-2016 Honda Brio VX" [ref=e367]
+            - generic [ref=e368]: 8 Photos
+          - generic [ref=e370]:
+            - link "Honda Brio 2013-2016 Honda Brio VX" [ref=e371] [cursor=pointer]:
+              - /url: https://www.zigwheels.com/used-car/honda/used-honda-brio-2013-2016/Honda-brio-2013-2016-honda-brio-vx/da9ba907-8811-4cac-9c98-ca5242e20a71
+            - generic [ref=e372]: Saket
+            - generic [ref=e374]: Rs. 2.95 Lakh
+            - generic [ref=e375]:
+              - list [ref=e377]:
+                - listitem [ref=e378]: Petrol
+                - listitem [ref=e379]: 69000 Kms
+                - listitem [ref=e380]: 2016 Model
+              - generic [ref=e382] [cursor=pointer]: View Seller Details
+        - generic [ref=e384]:
+          - generic [ref=e385]:
+            - link "Kia Seltos 2019-2023 Kia Seltos HTE Diesel" [ref=e386] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img "Kia Seltos 2019-2023 Kia Seltos HTE Diesel" [ref=e387]
+            - generic [ref=e388]: 4 Photos
+          - generic [ref=e390]:
+            - link "Kia Seltos 2019-2023 Kia Seltos HTE Diesel" [ref=e391] [cursor=pointer]:
+              - /url: https://www.zigwheels.com/used-car/kia/used-kia-seltos-2019-2023/Kia-seltos-2019-2023-kia-seltos-hte-diesel/d2e2ff7f-7208-4e82-94ee-ee542aa9dc85
+            - generic [ref=e392]: Bansed
+            - generic [ref=e394]: Rs. 10.00 Lakh
+            - generic [ref=e395]:
+              - list [ref=e397]:
+                - listitem [ref=e398]: Diesel
+                - listitem [ref=e399]: 120000 Kms
+                - listitem [ref=e400]: 2022 Model
+              - generic [ref=e402] [cursor=pointer]: View Seller Details
+        - generic [ref=e404]:
+          - generic [ref=e405]:
+            - link "Hyundai i20 Active Hyundai i20 Active 1.2 S" [ref=e406] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img "Hyundai i20 Active Hyundai i20 Active 1.2 S" [ref=e407]
+            - generic [ref=e408]: 6 Photos
+          - generic [ref=e410]:
+            - link "Hyundai i20 Active Hyundai i20 Active 1.2 S" [ref=e411] [cursor=pointer]:
+              - /url: https://www.zigwheels.com/used-car/hyundai/used-hyundai-i20-active/Hyundai-i20-active-hyundai-i20-active-1.2-s/c4c71ad7-4fad-4f58-8f00-dda1d8b184a2
+            - generic [ref=e412]: Nungambakkam
+            - generic [ref=e414]: Rs. 6.25 Lakh
+            - generic [ref=e415]:
+              - list [ref=e417]:
+                - listitem [ref=e418]: Petrol
+                - listitem [ref=e419]: 45000 Kms
+                - listitem [ref=e420]: 2016 Model
+              - generic [ref=e422] [cursor=pointer]: View Seller Details
+        - generic [ref=e424]:
+          - generic [ref=e425]:
+            - link "Renault Duster 2015-2016 Renault Duster 110PS Diesel RXZ Option" [ref=e426] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img "Renault Duster 2015-2016 Renault Duster 110PS Diesel RXZ Option" [ref=e427]
+            - generic [ref=e428]: 15 Photos
+          - generic [ref=e430]:
+            - link "Renault Duster 2015-2016 Renault Duster 110PS Diesel RXZ Option" [ref=e431] [cursor=pointer]:
+              - /url: https://www.zigwheels.com/used-car/renault/used-renault-duster-2015-2016/Renault-duster-2015-2016-renault-duster-110ps-diesel-rxz-option/ade63a7b-bdb6-4ae7-b563-1d3da01596df
+            - generic [ref=e432]: Kharadi
+            - generic [ref=e434]: Rs. 6.99 Lakh
+            - generic [ref=e435]:
+              - list [ref=e437]:
+                - listitem [ref=e438]: Diesel
+                - listitem [ref=e439]: 36000 Kms
+                - listitem [ref=e440]: 2016 Model
+              - generic [ref=e442] [cursor=pointer]: View Seller Details
+        - generic [ref=e444]:
+          - generic [ref=e445]:
+            - link "Mahindra Bolero Power Plus Mahindra Bolero Power Plus SLX" [ref=e446] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - img "Mahindra Bolero Power Plus Mahindra Bolero Power Plus SLX" [ref=e447]
+            - generic [ref=e448]: 1 Photos
+          - generic [ref=e450]:
+            - link "Mahindra Bolero Power Plus Mahindra Bolero Power Plus SLX" [ref=e451] [cursor=pointer]:
+              - /url: https://www.zigwheels.com/used-car/mahindra/used-mahindra-bolero-power-plus/Mahindra-bolero-power-plus-mahindra-bolero-power-plus-slx/8d0c819f-2698-4a50-9ef8-a138b476ca42
+            - generic [ref=e452]: Shamukh
+            - generic [ref=e454]: Rs. 5.00 Lakh
+            - generic [ref=e455]:
+              - list [ref=e457]:
+                - listitem [ref=e458]: Diesel
+                - listitem [ref=e459]: 100000 Kms
+                - listitem [ref=e460]: 2019 Model
+              - generic [ref=e462] [cursor=pointer]: View Seller Details
+  - dialog [active] [ref=e463]:
+    - generic [ref=e465]:
+      - generic [ref=e467]: All cities
+      - generic [ref=e470]:
+        - textbox [ref=e472]:
+          - /placeholder: Enter Your City
+        - generic [ref=e473]:
+          - paragraph [ref=e474]: MOST POPULAR CITIES
+          - listitem [ref=e475]:
+            - link [ref=e476] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - text: Ahmedabad
+          - listitem [ref=e477]:
+            - link [ref=e478] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - text: Bangalore
+          - listitem [ref=e479]:
+            - link [ref=e480] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - text: Mumbai
+          - listitem [ref=e481]:
+            - link [ref=e482] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - text: Jaipur
+          - listitem [ref=e483]:
+            - link [ref=e484] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - text: Gurgaon
+          - listitem [ref=e485]:
+            - link [ref=e486] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - text: Delhi
+          - listitem [ref=e487]:
+            - link [ref=e488] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - text: Chennai
+          - listitem [ref=e489]:
+            - link [ref=e490] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - text: Pune
+          - listitem [ref=e491]:
+            - link [ref=e492] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - text: Hyderabad
+          - listitem [ref=e493]:
+            - link [ref=e494] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - text: Kolkata
+          - listitem [ref=e495]:
+            - link [ref=e496] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - text: Agra
+          - listitem [ref=e497]:
+            - link [ref=e498] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - text: Lucknow
+          - listitem [ref=e499]:
+            - link [ref=e500] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - text: Chandigarh
+          - listitem [ref=e501]:
+            - link [ref=e502] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - text: Kanpur
+          - listitem [ref=e503]:
+            - link [ref=e504] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - text: Bhubaneswar
+          - listitem [ref=e505]:
+            - link [ref=e506] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - text: Dehradun
+          - listitem [ref=e507]:
+            - link [ref=e508] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - text: Rajkot
+          - listitem [ref=e509]:
+            - link [ref=e510] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - text: Surat
+          - listitem [ref=e511]:
+            - link [ref=e512] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - text: Vadodara
+          - listitem [ref=e513]:
+            - link [ref=e514] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - text: Ludhiana
+  - contentinfo [ref=e515]:
+    - text:    
+    - generic [ref=e517]:
+      - list [ref=e518]:
+        - listitem [ref=e519]:
+          - generic [ref=e520] [cursor=pointer]: About Us
+        - listitem [ref=e521]:
+          - generic [ref=e522] [cursor=pointer]: Advertise with us
+        - listitem [ref=e523]:
+          - generic [ref=e524] [cursor=pointer]: contact us
+      - list [ref=e525]:
+        - listitem [ref=e526]:
+          - link "Terms of use" [ref=e527] [cursor=pointer]:
+            - /url: /termsofuse
+        - listitem [ref=e528]:
+          - link "privacy policy" [ref=e529] [cursor=pointer]:
+            - /url: /privacypolicy
+        - listitem [ref=e530]:
+          - generic [ref=e531] [cursor=pointer]: feedback
+      - generic [ref=e532]:
+        - generic [ref=e533]:
+          - img "zig-logo" [ref=e535] [cursor=pointer]
+          - list [ref=e536]:
+            - listitem [ref=e537]:
+              - generic [ref=e539]: 
+            - listitem [ref=e540]:
+              - generic [ref=e542]: 
+            - listitem [ref=e543]:
+              - generic [ref=e545]: 
+            - listitem [ref=e546]:
+              - generic [ref=e548]: 
+        - generic [ref=e549]:
+          - text: Download ZigWheels app
+          - generic [ref=e550]:
+            - generic [ref=e551]: "4.4"
+            - generic [ref=e552]: 
+            - generic [ref=e553]: User Rating
+            - generic [ref=e554]: 10 Lakh+
+            - generic [ref=e555]: Download
+        - generic:
+          - img "appimg"
+          - img "appimg"
+    - generic [ref=e557]: © 2008-2025 Girnar Software Pvt. Ltd. All rights Reserved.
+```
